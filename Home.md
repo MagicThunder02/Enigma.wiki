@@ -14,5 +14,8 @@ How to use:
          /plug to change plug settings
          /help to show possible commands
 
-If you want to see how works a real enigma machine: https://en.wikipedia.org/wiki/Enigma_machine
-Otherwise if you are Italian (like I am!), you can see this: http://www.crittologia.eu/critto/enigma_mat.html
+If you want to see how works a real enigma machine:
+https://en.wikipedia.org/wiki/Enigma_machine
+
+Otherwise if you are Italian (like I am!), you can see this:
+http://www.crittologia.eu/critto/enigma_mat.html
