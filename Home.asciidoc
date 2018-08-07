@@ -4,8 +4,8 @@ How to use:
 
     from prompt:
         "/crypt" to crypt words or a sentence
-        "/key" to change rotor settings
-        "/plug" to change plug settings
+        "/key" to change rotors settings
+        "/plug" to change plugs settings
         "/help" to show possible commands
    
     from telegram:
